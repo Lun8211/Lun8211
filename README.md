@@ -1,6 +1,4 @@
-[![Maintainer](https://img.shields.io/badge/Maintainer-sao--100--floors-8957e5?style=flat-square&logo=github)](https://github.com/waterdolphinkiller/sao-100-floors)
-[![PRs Reviewed & Merged](https://img.shields.io/badge/PRs-Review%20%26%20Merge-2ea44f?style=flat-square&logo=git)](https://github.com/waterdolphinkiller/sao-100-floors/pulls?q=is%3Apr+involves%3ALun8211)
-[![Issues Triaged](https://img.shields.io/badge/Issues-Triage%20%26%20Close-0969da?style=flat-square&logo=github)](https://github.com/waterdolphinkiller/sao-100-floors/issues?q=is%3Aissue+involves%3ALun8211)
+🫪
 
 <!--
 **Lun8211/Lun8211** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
